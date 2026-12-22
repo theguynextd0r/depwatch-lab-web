@@ -1,0 +1,25 @@
+{
+  "name": "depwatch-lab-web",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/theguynextd0r/depwatch-lab-web.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/theguynextd0r/depwatch-lab-web/issues"
+  },
+  "homepage": "https://github.com/theguynextd0r/depwatch-lab-web#readme",
+  "dependencies": {
+    "ejs": "3.1.6",
+    "follow-redirects": "1.14.0",
+    "ws": "7.4.0"
+  }
+}
